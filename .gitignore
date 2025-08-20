@@ -1,0 +1,36 @@
+# Compiled class files
+*.class
+
+# Log files
+*.log
+*~
+*.swp
+
+# Package files
+*.jar
+*.war
+*.ear
+*.zip
+*.tar.gz
+
+# Eclipse project specific files
+# The bin folder is the default folder for compiled .class files
+/bin/
+.settings/
+.project
+.classpath
+
+# Build tool folders (Maven, Gradle)
+/target/
+/build/
+.gradle/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# User-specific IDE files (good to include for other developers)
+.idea/
+*.iml
+*.iws
+*.ipr

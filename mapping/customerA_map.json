@@ -1,0 +1,4 @@
+{
+  "id_path": "deviceInfo.deviceId",
+  "location_path": "deviceInfo.site"
+}
